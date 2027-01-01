@@ -1,7 +1,7 @@
 ---
 title: '大掃除の合間にClaude ProjectsとCodexでAndroidアプリ6本を更新した'
 description: '長期休暇恒例のAndroidアプリ更新を、Claude ProjectsとOpus 5.6に任せて、レビューはCodexにしてみた。更新だけのつもりが、テストとリリースの自動化までできた。'
-pubDate: '2026-12-31'
+pubDate: '2027-01-01'
 heroImage: '../../../../../images/categories/android.png'
 tags:
   - Android
