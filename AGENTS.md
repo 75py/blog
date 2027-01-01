@@ -4,10 +4,10 @@ The source of https://www.nagopy.com/, a static site made with Astro. This file 
 
 ## Rules
 
-- **Merging to `main` publishes the site at once.** Only 75py decides that, also for small fixes.
+- **Merging to `main` publishes the site at once.** Leave even a small fix as a pull request.
 - **`src/pages/privacy-policy.md` is the privacy policy of apps on Google Play.** It has to match what the apps do now. Change it only for a real change in an app, update its `updatedDate`, and say in the pull request which app needs it and when it may go live. It is in Japanese only.
-- **Articles are the words of 75py.** Do not make up opinions, feelings or experiences, and check numbers and dates against a source. Follow the tone of the existing articles. In an existing article, change only what was asked.
-- **This repository is public**, and so is every file in `public/`. Call the author 75py. Leave out other personal names, addresses, and the names and contents of private repositories, also in commits and pull requests.
+- **Articles are the words of their author.** Do not make up opinions, feelings or experiences, and check numbers and dates against a source. Follow the tone of the existing articles. In an existing article, change only what was asked.
+- **Every file in `public/` is published as it is**, also when no page links to it.
 
 ## Good to know
 
@@ -29,10 +29,10 @@ The build also checks the frontmatter. There are no unit tests. Published articl
 
 ## Commits and pull requests
 
-Commit subjects are short English imperatives. In the pull request, say which pages change, what you checked and what you did not. Add pictures from before and after when the layout changes. Replies to 75py are in Japanese.
+Commit subjects are short English imperatives. In the pull request, say which pages change, what you checked and what you did not. Add pictures from before and after when the layout changes.
 
 ## Code Review Rules
 
-- **Things that must not be public.** Flag personal names other than 75py, addresses, credentials, and names or contents of private repositories, also inside pictures.
+- **Things that must not be public.** Flag credentials and personal data, also inside pictures.
 - **Wrong promises.** Flag a change to the privacy policy that says less than an app does, or that removes an app which is still on Google Play.
 - **Broken links.** Flag a published article that is moved or renamed without a redirect.
