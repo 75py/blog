@@ -1,0 +1,37 @@
+version: 2
+updates:
+  # Once a month, one pull request updates all GitHub Actions.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    # Leaves time for others to notice a bad or hijacked release.
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+  # npm packages. Once a month, one pull request updates the packages named in package.json.
+  # Major versions often need changes, so they get a second pull request and don't block the rest.
+  # Packages that come with them are only updated as far as npm needs, or by a security update.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      packages:
+        patterns: ["*"]
+        update-types: [minor, patch]
+      packages-major:
+        patterns: ["*"]
+        update-types: [major]
+    ignore:
+      # From 0.33 the line breaks in the social images (ogp.png) move. Update it by hand and look at the images.
+      - dependency-name: satori
+        update-types: ["version-update:semver-minor"]
+      # textlint 16 still uses a glob version with open security alerts (16.2.7 asks for ^14.0.9).
+      # Remove this when the newest textlint uses glob 15.0.14 or later.
+      - dependency-name: textlint
+        update-types: ["version-update:semver-major"]
