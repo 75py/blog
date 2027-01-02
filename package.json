@@ -15,18 +15,18 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^8.2.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.2.2"
   },
   "devDependencies": {
-    "@astrojs/partytown": "^2.1.7",
+    "@astrojs/partytown": "^2.1.9",
     "@resvg/resvg-js": "^2.6.2",
     "satori": "^0.67.1",
     "sharp": "^0.35.3",
     "textlint": "^15.8.0",
     "textlint-rule-no-todo": "^2.0.1",
-    "textlint-rule-preset-ja-technical-writing": "^12.0.2",
+    "textlint-rule-preset-ja-technical-writing": "^12.1.0",
     "textlint-rule-prh": "^6.0.0"
   }
 }
