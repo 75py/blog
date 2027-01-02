@@ -50,6 +50,7 @@ export class OgImageGenerator {
                         width: '1200px',
                         height: '630px',
                         padding: '70px',
+                        boxSizing: 'border-box',
                         display: 'flex',
                         flexDirection: 'column',
                         alignItems: 'center',
@@ -73,7 +74,6 @@ export class OgImageGenerator {
                                                 fontWeight: '700',
                                                 textAlign: 'center',
                                                 overflowWrap: 'break-word',
-                                                wordWrap: 'keep-all',
                                             },
                                         }
                                     },
@@ -91,6 +91,7 @@ export class OgImageGenerator {
                                     width: '100%',
                                     height: '100%',
                                     padding: '70px',
+                                    boxSizing: 'border-box',
                                     display: 'flex',
                                     flexDirection: 'column',
                                     alignItems: 'center',
