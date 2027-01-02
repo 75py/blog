@@ -25,7 +25,7 @@ npm run build
 npx textlint <the article you changed>
 ```
 
-The build also checks the frontmatter. There are no unit tests. Published articles already have many textlint findings, for example for 「思う」: fix what is a mistake, and keep the voice of the author. When the layout or CSS changes, look at the affected pages with `npm run preview`, wide and narrow.
+The build also checks the frontmatter. There are no unit tests. textlint looks only for mistakes, such as a repeated word, an unclosed bracket or a misspelled name (`prh.yml`), so fix what it finds. It does not check style: keep the voice of the author. When the layout or CSS changes, look at the affected pages with `npm run preview`, wide and narrow.
 
 ## Commits and pull requests
 
