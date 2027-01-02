@@ -8,7 +8,7 @@ tags:
   - Pixel
 ---
 
-[Pixel 9 Pro Foldを使ってみた感想、どんな人におすすめか](../../09/23/pixel-9-pro-fold.md)の続きで、 Pixel 9 Pro Foldと一緒に使っているアクセサリーを紹介する。
+[Pixel 9 Pro Foldを使ってみた感想、どんな人におすすめか](/blog/2024/09/23/pixel-9-pro-fold/)の続きで、 Pixel 9 Pro Foldと一緒に使っているアクセサリーを紹介する。
 
 ## ケース
 
