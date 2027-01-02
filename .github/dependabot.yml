@@ -31,3 +31,7 @@ updates:
       # From 0.33 the line breaks in the social images (ogp.png) move. Update it by hand and look at the images.
       - dependency-name: satori
         update-types: ["version-update:semver-minor"]
+      # textlint 16 still uses a glob version with open security alerts (16.2.7 asks for ^14.0.9).
+      # Remove this when the newest textlint uses glob 15.0.14 or later.
+      - dependency-name: textlint
+        update-types: ["version-update:semver-major"]
