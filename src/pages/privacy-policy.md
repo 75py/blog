@@ -3,7 +3,7 @@ layout: ../layouts/BaseLayout.astro
 title: '個人情報保護方針（プライバシーポリシー）'
 description: '個人情報保護方針（プライバシーポリシー）'
 pubDate: '2017-03-20'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 本プライバシーポリシーは、Google Play上で「75py」のデベロッパー名を使用するNAGOWORKS（以下「当方」）が提供するAndroidアプリ（以下「各アプリ」）に適用されます。
@@ -66,11 +66,11 @@ Foldlyticsは、利用状況と、その集計・判定に必要な情報およ�
 
 ### 広告配信とプライバシー設定
 
-Aplinでは、広告を表示するため、Google LLCが提供するGoogle AdMob（Google Mobile Ads SDK）を使用しています。
+Aplinでは、広告を表示するため、Google LLCが提供するGoogle AdMob（GMA Next-Gen SDK）を使用しています。
 
 また、広告に関する同意およびプライバシー設定を管理するため、Google LLCが提供するGoogle User Messaging Platform（UMP）SDKを使用しています。
 
-Google Mobile Ads SDKは、広告配信、分析、広告効果の測定および不正行為の防止を目的として、情報を自動的に取得します。取得する情報には、IPアドレス、アプリの操作情報、診断情報、広告ID等の端末・アカウント識別子が含まれます。IPアドレスは、デバイスのおおまかな位置の推定に使用される場合があります。取得した情報はGoogle LLCへ送信され、通信時に暗号化されます。
+GMA Next-Gen SDKは、広告配信、分析、広告効果の測定および不正行為の防止を目的として、情報を自動的に取得します。取得する情報には、IPアドレス、アプリの操作情報、診断情報、広告ID等の端末・アカウント識別子が含まれます。IPアドレスは、デバイスのおおまかな位置の推定に使用される場合があります。取得した情報はGoogle LLCへ送信され、通信時に暗号化されます。
 
 UMP SDKは、表示すべきプライバシーメッセージの確認と利用者の選択の処理のため、Google LLCと通信します。
 
@@ -78,8 +78,8 @@ Googleによる情報の保存および削除を含む取扱いについては�
 
 - [Googleプライバシーポリシー](https://policies.google.com/privacy?hl=ja)
 - [Googleのサービスを使用するサイトやアプリから収集した情報の使用](https://policies.google.com/technologies/partner-sites?hl=ja)
-- [Google Mobile Ads SDKのデータ開示](https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ja)
-- [Google User Messaging Platform SDK](https://developers.google.com/admob/android/privacy?hl=ja)
+- [GMA Next-Gen SDKのデータ開示](https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure?hl=ja)
+- [Google User Messaging Platform SDK](https://developers.google.com/admob/android/next-gen/privacy?hl=ja)
 
 <hr class="app-policy-divider">
 
@@ -102,5 +102,6 @@ Googleによる情報の保存および削除を含む取扱いについては�
 2022年4月1日 改定<br>
 2026年8月16日 提供中のアプリのデータ取扱いに合わせて全面改定し、FoldlyticsとAplinの記載をアプリ別に整理<br>
 2026年8月23日 Foldlyticsの保存・共有機能に関する記載を整理<br>
-2026年12月31日 法令対応のための年齢範囲の確認に関する記載を追加
+2026年12月31日 法令対応のための年齢範囲の確認に関する記載を追加<br>
+2027年1月2日 Aplinで使用する広告SDKの変更に合わせて、名称とリンクを更新
 </div>
