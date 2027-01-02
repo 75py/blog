@@ -1,0 +1,14 @@
+version: 1
+rules:
+  # 下書きの「本人に確認」の印の消し忘れ
+  - expected: （確認して消す）
+    pattern: /【本人に確認[^】]*】/
+  # 名前の書き間違い
+  - expected: GitHub
+  - expected: MacBook
+  - expected: JavaScript
+  - expected: TypeScript
+  - expected: ChatGPT
+  - expected: OpenAI
+  - expected: iPhone
+  - expected: YouTube
